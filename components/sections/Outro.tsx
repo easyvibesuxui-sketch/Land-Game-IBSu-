@@ -45,6 +45,13 @@ export default function Outro() {
           <p className="hud-tight text-[var(--faint)]">
             Hardware only. No pricing, no forms.
           </p>
+          <a
+            href="https://www.khomeriki.design/"
+            rel="author"
+            className="hud-tight link-underline text-[var(--muted)] transition-colors hover:text-[var(--text)]"
+          >
+            Designed &amp; built by Nodari Khomeriki
+          </a>
         </div>
       </div>
     </footer>
